@@ -1,0 +1,6 @@
+<input type="checkbox" [checked]="todo.completed" (change)="toggle.emit()" />
+
+<span *ngIf="!isEditing" [class.completed]="todo.completed">{{
+  todo.text
+}}</span>
+<input *ngIf="isEditing" [(ngModel)]="newText" />

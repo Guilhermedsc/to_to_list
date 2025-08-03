@@ -1,0 +1,129 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to right, #667eea, #764ba2);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 50px;
+}
+
+/* Container principal */
+.container {
+    background: #ffffff;
+    width: 100%;
+    max-width: 500px;
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Formulário */
+form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+form input {
+    flex: 1;
+    padding: 10px;
+    border: 2px solid #ddd;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+form button {
+    padding: 10px 16px;
+    background-color: #667eea;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+form button:hover {
+    background-color: #5a67d8;
+}
+
+/* Lista */
+ul {
+    list-style: none;
+}
+
+li {
+    display: flex;
+    align-items: center;
+    background: #f8f8f8;
+    padding: 10px 15px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    justify-content: space-between;
+}
+
+li input[type="checkbox"] {
+    margin-right: 10px;
+    transform: scale(1.2);
+}
+
+li span {
+    flex: 1;
+    font-size: 16px;
+    color: #333;
+}
+
+li span.completed {
+    text-decoration: line-through;
+    color: #aaa;
+}
+
+/* Botões */
+li button {
+    margin-left: 10px;
+    padding: 6px 10px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+li button:first-of-type {
+    background-color: #4fd1c5;
+    color: white;
+}
+
+li button:first-of-type:hover {
+    background-color: #38b2ac;
+}
+
+li button:last-of-type {
+    background-color: #f56565;
+    color: white;
+}
+
+li button:last-of-type:hover {
+    background-color: #e53e3e;
+}
+
+li input[type="text"] {
+    flex: 1;
+    font-size: 16px;
+    padding: 6px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}

@@ -1,0 +1,11 @@
+<div class="container">
+  <h1>To-Do List</h1>
+  <app-todo-form (onAdd)="addTodo($event)"></app-todo-form>
+  <app-todo-list
+    [todos]="todos"
+    (onToggle)="toggleTodo($event)"
+    (onDelete)="deleteTodo($event)"
+    (onEdit)="editTodo($event.id, $event.text)"
+  >
+  </app-todo-list>
+</div>

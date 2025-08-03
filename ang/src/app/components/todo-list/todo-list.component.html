@@ -1,0 +1,11 @@
+<ul>
+  <li *ngFor="let todo of todos">
+    <app-todo-item
+      [todo]="todo"
+      (toggle)="onToggle.emit(todo.id)"
+      (delete)="onDelete.emit(todo.id)"
+      (edit)="onEdit.emit($event)"
+    >
+    </app-todo-item>
+  </li>
+</ul>
